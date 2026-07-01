@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MABRY – Loan and SSI Upgrade & Support</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Hero with real photo */
+        .hero {
+            background: none;
+            position: relative;
+        }
+        .hero-photo {
+            position: absolute;
+            inset: 0;
+            background-image: url('img-hero.jpg');
+            background-size: cover;
+            background-position: center top;
+            z-index: 0;
+        }
+        .hero-photo::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                105deg,
+                rgba(0, 30, 80, 0.88) 0%,
+                rgba(0, 57, 140, 0.78) 45%,
+                rgba(0, 57, 140, 0.35) 100%
+            );
+        }
+        .hero-bg, .hero-grid { display: none; }
+
+        /* Why section with real photo */
+        .why-photo-wrap {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,87,184,0.18);
+        }
+        .why-photo-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            border-radius: 20px;
+        }
+        .why-photo-badge {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            background: white;
+            border-radius: 12px;
+            padding: 14px 20px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+        }
+        .why-photo-badge .num { font-size: 1.5rem; font-weight: 800; color: #0057B8; line-height:1; }
+        .why-photo-badge .lbl { font-size: 0.75rem; color: #9aa3b0; margin-top: 3px; }
+
+        /* Override why-cards to be the photo */
+        .why-cards {
+            display: block;
+            height: 480px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="loading-overlay">
+    <div class="loading-spinner"></div>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar">
+    <div class="container nav-inner">
+
+        <div class="logo">
+            <span class="logo-main">MABRY</span>
+            <span class="logo-sub">Loan &amp; SSI Upgrade and Support</span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <a href="apply.html" class="nav-cta">Apply Now</a>
+        </nav>
+
+        <button class="hamburger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+</header>
+
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+
+    <div class="hero-photo"></div>
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+
+    <div class="container">
+        <div class="hero-content">
+
+            <div class="hero-badge fade-in">
+                <span class="dot"></span>
+                Reliable Solutions. Real Results.
+            </div>
+
+            <h1 class="fade-in fade-in-delay-1">
+                MABRY <span>Loan &amp; SSI</span><br>Upgrade and Support
+            </h1>
+
+            <p class="fade-in fade-in-delay-2">
+                We deliver trusted financial solutions — from loan approvals to SSI
+                benefit upgrades — that help our clients move forward with confidence.
+            </p>
+
+            <div class="hero-btns fade-in fade-in-delay-3">
+                <a href="apply.html" class="btn btn-primary">Apply Now</a>
+                <a href="services.html" class="btn btn-outline">Our Services</a>
+            </div>
+
+            <div class="hero-stats fade-in fade-in-delay-4">
+                <div>
+                    <div class="hero-stat-num" data-count="10" data-suffix="K+">0</div>
+                    <div class="hero-stat-label">Happy Clients</div>
+                </div>
+                <div>
+                    <div class="hero-stat-num" data-prefix="$" data-count="5" data-suffix="M+">0</div>
+                    <div class="hero-stat-label">Loans Approved</div>
+                </div>
+                <div>
+                    <div class="hero-stat-num">24/7</div>
+                    <div class="hero-stat-label">Client Support</div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="hero-visual">
+            <div class="hero-card-float card-1">
+                <div class="card-title">Approval Rate</div>
+                <div class="card-value">96%</div>
+                <div class="card-sub"><span class="card-dot"></span>Applications approved</div>
+            </div>
+            <div class="hero-card-float card-2">
+                <div class="card-title">Avg. Processing</div>
+                <div class="card-value">24 hrs</div>
+                <div class="card-sub">Fast turnaround</div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ===== SERVICES ===== -->
+<section class="services" id="services">
+    <div class="container">
+
+        <div class="services-header fade-in">
+            <span class="section-label">OUR SERVICES</span>
+            <h2>Loan &amp; SSI Solutions For Everyone</h2>
+            <p>We listen, we solve, we deliver — every step of the way.</p>
+        </div>
+
+        <div class="services-grid">
+
+            <div class="service-card fade-in fade-in-delay-1">
+                <div class="service-icon">🤝</div>
+                <h3>Loan Assistance</h3>
+                <p>Fast, flexible loan approvals tailored to your financial situation with competitive rates and clear terms.</p>
+            </div>
+
+            <div class="service-card fade-in fade-in-delay-2">
+                <div class="service-icon">📈</div>
+                <h3>SSI Upgrade Support</h3>
+                <p>Expert guidance to help you navigate SSI benefit upgrades and maximize the support you're entitled to receive.</p>
+            </div>
+
+            <div class="service-card fade-in fade-in-delay-3">
+                <div class="service-icon">🎧</div>
+                <h3>Dedicated Support</h3>
+                <p>Our team is available around the clock to answer your questions and guide you through every step of the process.</p>
+            </div>
+
+            <div class="service-card fade-in fade-in-delay-1">
+                <div class="service-icon">📋</div>
+                <h3>Benefit Consultation</h3>
+                <p>One-on-one consultations with specialists to review your benefits and identify upgrade opportunities.</p>
+            </div>
+
+            <div class="service-card fade-in fade-in-delay-2">
+                <div class="service-icon">✅</div>
+                <h3>Client Verification</h3>
+                <p>Secure, confidential verification services that protect your identity while speeding up your application.</p>
+            </div>
+
+            <div class="service-card fade-in fade-in-delay-3">
+                <div class="service-icon">📄</div>
+                <h3>Application Guidance</h3>
+                <p>Step-by-step support through every form and filing to ensure accuracy and the fastest possible processing.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ===== WHY CHOOSE US ===== -->
+<section class="why" id="why">
+    <div class="container">
+        <div class="why-grid">
+
+            <div class="why-text">
+                <span class="section-label fade-in">OUR PROMISE</span>
+                <h2 class="fade-in fade-in-delay-1">Your Goals. Our Solutions. Stronger Together.</h2>
+                <p class="fade-in fade-in-delay-2">
+                    We deliver solutions. We provide support. We build relationships.
+                    We put our clients first — every single time.
+                </p>
+
+                <div class="why-list">
+                    <div class="why-item fade-in fade-in-delay-1">
+                        <div class="why-icon">👂</div>
+                        <div class="why-item-text">
+                            <h4>We Listen</h4>
+                            <p>We take the time to understand your needs before recommending any solution.</p>
+                        </div>
+                    </div>
+                    <div class="why-item fade-in fade-in-delay-2">
+                        <div class="why-icon">💡</div>
+                        <div class="why-item-text">
+                            <h4>We Solve</h4>
+                            <p>We find the right financial solution matched to your exact situation.</p>
+                        </div>
+                    </div>
+                    <div class="why-item fade-in fade-in-delay-3">
+                        <div class="why-icon">🎯</div>
+                        <div class="why-item-text">
+                            <h4>We Deliver</h4>
+                            <p>We deliver results you can count on — fast approvals, real upgrades, real outcomes.</p>
+                        </div>
+                    </div>
+                    <div class="why-item fade-in fade-in-delay-4">
+                        <div class="why-icon">🛡️</div>
+                        <div class="why-item-text">
+                            <h4>We Support</h4>
+                            <p>We're here for you every step of the way, even after your application is approved.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Real photo from Image 2 -->
+            <div class="why-cards fade-in fade-in-delay-2">
+                <div class="why-photo-wrap">
+                    <img src="img-about.jpg" alt="MABRY team working with clients">
+                    <div class="why-photo-badge">
+                        <div class="num" data-count="10" data-suffix="K+">0</div>
+                        <div class="lbl">Clients Served</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testimonials" id="testimonials">
+    <div class="container">
+
+        <div class="testimonials-header fade-in">
+            <span class="section-label">TESTIMONIALS</span>
+            <h2>What Our Clients Say</h2>
+            <p>Real stories from people MABRY has helped move forward.</p>
+        </div>
+
+        <div class="testimonials-grid">
+
+            <div class="testimonial-card fade-in fade-in-delay-1">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">
+                    "MABRY helped me get my loan approved in under 48 hours.
+                    The team was professional, responsive, and made the whole process so simple."
+                </p>
+                <div class="testimonial-author">
+                    <div class="avatar">MJ</div>
+                    <div>
+                        <div class="author-name">Marcus Johnson</div>
+                        <div class="author-loc">Atlanta, GA</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card fade-in fade-in-delay-2">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">
+                    "I had no idea I qualified for an SSI upgrade. Their consultation team
+                    walked me through everything and I received an increase within weeks."
+                </p>
+                <div class="testimonial-author">
+                    <div class="avatar">TW</div>
+                    <div>
+                        <div class="author-name">Tanya Williams</div>
+                        <div class="author-loc">Houston, TX</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card fade-in fade-in-delay-3">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">
+                    "The support I received from MABRY was unlike anything I expected.
+                    They treated me like a priority client from the very first call."
+                </p>
+                <div class="testimonial-author">
+                    <div class="avatar">RD</div>
+                    <div>
+                        <div class="author-name">Raymond Davis</div>
+                        <div class="author-loc">Chicago, IL</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ===== CTA BAND ===== -->
+<section class="cta-band">
+    <div class="container">
+        <h2 class="fade-in">Ready To Move Forward?</h2>
+        <p class="fade-in fade-in-delay-1">Apply today and receive a decision within 24 hours. No obligation, no hidden fees.</p>
+        <div class="cta-btns fade-in fade-in-delay-2">
+            <a href="apply.html" class="btn btn-white">Apply Now</a>
+            <a href="contact.html" class="btn btn-outline">Contact Us</a>
+        </div>
+    </div>
+</section>
+
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="logo-main">MABRY</span>
+                    <span class="logo-sub">Loan &amp; SSI Upgrade and Support</span>
+                </div>
+                <p>Reliable Solutions. Real Results. We help individuals and families access trusted financial support with confidence.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Company</h4>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="apply.html">Apply</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Support</h4>
+                <div class="footer-links">
+                    <a href="contact.html">Contact Us</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <div class="footer-contact-item">
+                    <span>📍</span> United States
+                </div>
+                <div class="footer-contact-item">
+                    <span>📞</span> +1 234 567 890
+                </div>
+                <div class="footer-contact-item">
+                    <span>✉</span> Desmondgodpower0@gmail.com
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 MABRY Loan and SSI Upgrade &amp; Support. All Rights Reserved.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+<button class="back-to-top" aria-label="Back to top">↑</button>
+<script src="js/script.js"></script>
+
+</body>
+</html>
